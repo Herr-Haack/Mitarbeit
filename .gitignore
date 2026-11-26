@@ -1,0 +1,6 @@
+Mitarbeit.exe
+*.exe
+dist/
+Auswertung/
+einstellungen.txt
+*.tmp

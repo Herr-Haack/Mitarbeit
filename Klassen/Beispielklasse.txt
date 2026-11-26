@@ -1,0 +1,7 @@
+# Eine Zeile pro Kind. Optional eigenes Kürzel nach Semikolon.
+Anna Beispiel
+Ben Muster
+Clara Test; Cla
+David Probe
+Max Müller
+Max Schulz
